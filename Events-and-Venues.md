@@ -3,7 +3,7 @@
 
 Backend: [Events and Venues](https://everise.dev/docs/backend/features/events-and-venues.html).
 
-Both are open to everyone. Their pages are kept out of search engines (`robots: noindex`), since Partake and FFXIV Venues are their homes.
+Both are open to everyone. Their pages are kept out of search engines (`robots: noindex`, written by the Worker and again by the app) and out of the sitemap, since Partake and FFXIV Venues are their homes. The Venues and Events lists themselves are indexed.
 
 ## Events
 
